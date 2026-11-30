@@ -319,3 +319,15 @@ footer .links a + a {
     font-size: 1.7rem;
   }
 }
+
+/* Immagini pixel-art: ingrandite a tutta larghezza senza sfocatura */
+figure.pixel {
+  margin: 1.5em 0;
+}
+
+figure.pixel img {
+  box-sizing: border-box;
+  width: 100%;
+  height: auto;
+  image-rendering: pixelated;
+}
