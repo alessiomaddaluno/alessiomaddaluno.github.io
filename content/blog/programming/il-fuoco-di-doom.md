@@ -6,7 +6,7 @@ description: "Come funziona l'effetto fuoco di DOOM su PlayStation."
 images: ["/images/programming/il-fuoco-di-doom/cover.png"]
 ---
 
-![Il fuoco di DOOM con sopra la riga chiave dell'algoritmo](/images/programming/il-fuoco-di-doom/cover.png)
+![La riga chiave dell'algoritmo sopra il fuoco di DOOM](/images/programming/il-fuoco-di-doom/cover.png)
 
 In un mondo in cui gli LLM vomitano migliaia di righe di codice al minuto, credo che ogni tanto un informatico debba rallentare e tornare alla semplicità.
 
