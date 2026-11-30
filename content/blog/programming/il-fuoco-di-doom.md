@@ -2,7 +2,11 @@
 title: "Come funziona il fuoco di DOOM?"
 date: "2026-11-30T17:50:28+01:00"
 tags: ["programming"]
+description: "Come funziona l'effetto fuoco di DOOM su PlayStation."
+images: ["/images/programming/il-fuoco-di-doom/cover.png"]
 ---
+
+![Il fuoco di DOOM con sopra la riga chiave dell'algoritmo](/images/programming/il-fuoco-di-doom/cover.png)
 
 In un mondo in cui gli LLM vomitano migliaia di righe di codice al minuto, credo che ogni tanto un informatico debba rallentare e tornare alla semplicità.
 
