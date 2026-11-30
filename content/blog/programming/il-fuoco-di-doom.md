@@ -10,7 +10,7 @@ images: ["/images/programming/il-fuoco-di-doom/cover.png"]
 
 In un mondo in cui gli LLM vomitano migliaia di righe di codice al minuto, credo che ogni tanto un informatico debba rallentare e tornare alla semplicità.
 
-Non tutto deve essere utile, scalabile o pronto per la produzione. A volte basta la curiosità di capire come funziona qualcosa, anche solo per il piacere di farlo.
+Non tutto deve essere utile, scalabile o production-ready. A volte basta la curiosità di capire come funziona qualcosa, anche solo per il piacere di farlo.
 
 DOOM, in questo senso, è un pozzo senza fondo: un concentrato di ingegno e ottimizzazione a basso livello da cui c'è sempre qualcosa da imparare.
 
