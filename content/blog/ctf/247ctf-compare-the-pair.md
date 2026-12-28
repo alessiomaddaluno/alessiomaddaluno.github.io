@@ -4,6 +4,7 @@ date: 2025-10-19T23:44:44+02:00
 tags: ["ctf"]
 categories: ["cybersecurity"]
 draft: false
+aliases: ["/247ctf-compare-the-pair/"]
 ---
 
 # Compare The Pair - WEB

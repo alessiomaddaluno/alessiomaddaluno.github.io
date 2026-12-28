@@ -3,6 +3,7 @@ title: "Anatomia di un'estensione malevola per Edge"
 date: 2026-07-08T21:19:50+02:00
 tags: ["reverse engineering"]
 draft: false
+aliases: ["/anatomia-di-unestensione-malevola-per-edge/"]
 ---
 
 ![Codice Deoffuscato](/images/reverse-engineering/anatomia-estensione-malevola-edge/codice_deoffuscato.png)

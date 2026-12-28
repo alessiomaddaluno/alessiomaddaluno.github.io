@@ -4,6 +4,7 @@ date: "2026-11-06T17:15:18+01:00"
 tags: ["cybersecurity","cve","reverse engineering"]
 description: "CVE-2026-123158: su OpenSSH senza PAM con musl, una password più lunga di 256 caratteri basta per entrare negli account con password disabilitata. Due componenti corretti, incastrati male."
 images: ["/images/cve/sshole/cover-terminal.png"]
+aliases: ["/dont-be-an-sshole-cve-2026-123158/"]
 ---
 
 ![Login SSH come root con una password di 257 caratteri](/images/cve/sshole/header.png)

@@ -3,6 +3,7 @@ title: "247ctf Forgotten File Pointer"
 date: 2025-10-22T21:19:07+02:00
 tags: ["ctf"]
 draft: false
+aliases: ["/247ctf-forgotten-file-pointer/"]
 ---
 
 # Forgotten File Pointer - WEB

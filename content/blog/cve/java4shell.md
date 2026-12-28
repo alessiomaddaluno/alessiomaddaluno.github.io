@@ -4,6 +4,7 @@ date: "2026-11-19T00:24:59+01:00"
 tags: ["cybersecurity","cve"]
 description: "CVE-2026-114938: sulle CPU con AVX-512 VBMI l'intrinsic del decoder Base64 di OpenJDK sottrae il padding senza controllarlo."
 images: ["/images/cve/java4shell/cover.png"]
+aliases: ["/un-intrinsic-senza-un-if-cve-2026-114938-java4shell/"]
 ---
 
 ![Lo pseudocodice dell'intrinsic Base64: remaining -= pad, senza il controllo che manca](/images/cve/java4shell/header.png)

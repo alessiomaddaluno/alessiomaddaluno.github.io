@@ -4,6 +4,7 @@ date: "2026-11-30T17:50:28+01:00"
 tags: ["programming"]
 description: "Come funziona l'effetto fuoco di DOOM su PlayStation. Un semplice algoritmo per creare fiamme credibili a partire da una semplice riga di pixel."
 images: ["/images/programming/il-fuoco-di-doom/cover.png"]
+aliases: ["/come-funziona-il-fuoco-di-doom/"]
 ---
 
 ![La riga chiave dell'algoritmo sopra il fuoco di DOOM](/images/programming/il-fuoco-di-doom/cover.png)
